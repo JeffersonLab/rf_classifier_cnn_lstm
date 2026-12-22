@@ -21,7 +21,7 @@ lttb==0.3.1
 MarkupSafe==2.0.1
 matplotlib==3.2.0
 matrixprofile==1.1.10
-msgpack==1.0.2
+msgpack==1.2.3
 numba==0.54.0
 numpy==1.21.2
 packaging==21.0

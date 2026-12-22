@@ -47,7 +47,7 @@ stumpy==1.9.2
 tblib==1.7.0
 threadpoolctl==2.2.0
 toolz==0.11.1
-tornado==6.1
+tornado==6.6.1
 tqdm==4.62.2
 tsfresh==0.18.0
 typing-extensions==3.10.0.2

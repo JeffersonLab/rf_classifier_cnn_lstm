@@ -9,7 +9,7 @@ dask==2021.9.0
 distributed==2021.9.0
 fsspec==2021.8.1
 HeapDict==1.0.1
-idna==3.2
+idna==3.15
 importlib-metadata==4.8.1
 Jinja2==3.0.1
 joblib==1.0.1
